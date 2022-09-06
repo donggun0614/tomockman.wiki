@@ -8,4 +8,4 @@
 
 * Think skateboarding is awesome.
 
-https://www.ispo.com/en/people/tony-hawk-biography-pictures
+![](https://www.ispo.com/en/people/tony-hawk-biography-pictures)
